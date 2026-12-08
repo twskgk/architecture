@@ -27,3 +27,10 @@
 
 https://www.falstad.com/s.py?s=NhR0pm электронная схема
 ![alt text](image.png)
+
+## Задача 4
+![alt text](image-4.png)
+
+## Задача 5
+
+![alt text](image-5.png)
