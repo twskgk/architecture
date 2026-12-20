@@ -14,7 +14,7 @@
 Равенство верно
 
 ## Задание 3
-![alt text](image-6.png)
+![alt text](image-6.png)\
 ![alt text](image-7.png)
 
 1.T<sub>0</sub>-сохраняет ноль
